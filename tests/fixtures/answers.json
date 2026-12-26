@@ -1,0 +1,76 @@
+{
+  "/walletsolidity/gettransactionbyid {\"value\":\"7add1c2ae7a1fd7f8c42bcbde096f73bec685da4f87db4238e71b29f1414580d\"}": {
+    "raw_data": {
+      "ref_block_bytes": "4e32",
+      "ref_block_hash": "beb6dd99ba93711b",
+      "expiration": 1798175990000,
+      "contract": [
+        {
+          "parameter": {
+            "value": {
+              "owner_address": "414fbc29ef6c7f44ce9a2d10af869bb0cffee27fdf",
+              "contract_address": "41a614f803b6fd780986a42c78ec9c7f77e6ded13c",
+              "data": "a9059cbb000000000000000000000000138fe4cb9d87620ea90af738aa5dce00f84f884300000000000000000000000000000000000000000000000000000004a817c800"
+            },
+            "type_url": "type.googleapis.com/protocol.TriggerSmartContract"
+          },
+          "type": "TriggerSmartContract"
+        }
+      ],
+      "timestamp": 1798121990159,
+      "fee_limit": 50000000
+    },
+    "signature": [
+      "650a9e68b85cb06569c56b7e447c2649fbb59a12bdf056dba96dce1d829e523f5bcce2e01da7e8ddb368b5a0b9ec19c6a548a4d53a2a9a9dfbab50284c0513b900"
+    ],
+    "ret": [
+      {
+        "contractRet": "SUCCESS"
+      }
+    ],
+    "raw_data_hex": "0a024e322208beb6dd99ba93711b40f0c190ddaa345aae01081f12a9010a31747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e54726967676572536d617274436f6e747261637412740a15414fbc29ef6c7f44ce9a2d10af869bb0cffee27fdf121541a614f803b6fd780986a42c78ec9c7f77e6ded13c2244a9059cbb000000000000000000000000138fe4cb9d87620ea90af738aa5dce00f84f884300000000000000000000000000000000000000000000000000000004a817c800708fd0b0c3aa34900180e1eb17",
+    "txID": "7add1c2ae7a1fd7f8c42bcbde096f73bec685da4f87db4238e71b29f1414580d"
+  },
+  "/walletsolidity/gettransactioninfobyid {\"value\":\"7add1c2ae7a1fd7f8c42bcbde096f73bec685da4f87db4238e71b29f1414580d\"}": {
+    "id": "7add1c2ae7a1fd7f8c42bcbde096f73bec685da4f87db4238e71b29f1414580d",
+    "blockNumber": 89149000,
+    "blockTimeStamp": 1798122000000,
+    "contractResult": [
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "contract_address": "41a614f803b6fd780986a42c78ec9c7f77e6ded13c",
+    "receipt": {
+      "energy_usage": 64284,
+      "origin_energy_usage": 1,
+      "energy_usage_total": 64285,
+      "net_usage": 345,
+      "result": "SUCCESS",
+      "energy_penalty_total": 49635
+    },
+    "log": [
+      {
+        "address": "a614f803b6fd780986a42c78ec9c7f77e6ded13c",
+        "topics": [
+          "ddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          "0000000000000000000000004fbc29ef6c7f44ce9a2d10af869bb0cffee27fdf",
+          "000000000000000000000000138fe4cb9d87620ea90af738aa5dce00f84f8843"
+        ],
+        "data": "00000000000000000000000000000000000000000000000000000004a817c800"
+      }
+    ]
+  },
+  "/walletsolidity/getblock {\"detail\":false}": {
+    "blockID": "0000000005514ffab4bb049c98decc6d674beaa0ab2be976a7f1d9c6bf9390c6",
+    "block_header": {
+      "raw_data": {
+        "timestamp": 1798319967000,
+        "txTrieRoot": "1e2762d685a3f8c3bcb8c1f6b2853262bc89c62a3a820583f69d7595d14e7629",
+        "parentHash": "0000000005514ff99fdeeb324dd45b2e1faeaccb335a8ef6d61ef71676ab0331",
+        "number": 89214970,
+        "witness_address": "41c05142fd1ca1e03688a43585096866ae658f2cb2",
+        "version": 39
+      },
+      "witness_signature": "6b352aa0226921bcda18cebae6fe4fbc585e350d78ce1c8692f2cb766124196a6b35f40e41f26d0c663f2dc67e189bb5747fae1e7b0f3303d47fb8dee3d07a6a00"
+    }
+  }
+}

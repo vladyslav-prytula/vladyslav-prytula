@@ -62,4 +62,10 @@ More in its [README](https://github.com/Tronergy/tron-tx-verdict#readme).
 
 [![Links](https://github.com/vladyslav-prytula/vladyslav-prytula/actions/workflows/links.yml/badge.svg)](https://github.com/vladyslav-prytula/vladyslav-prytula/actions/workflows/links.yml)
 
-This page is my own text, so I take no changes, but tell me about a mistake: see [CONTRIBUTING.md](CONTRIBUTING.md). License: [CC BY 4.0](LICENSE) for the text.
+### Contributing
+
+This page is my own text, so I take no changes. If you see a mistake, tell me: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### License
+
+[CC BY 4.0](LICENSE) for the text.
