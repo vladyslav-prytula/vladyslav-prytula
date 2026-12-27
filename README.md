@@ -3,9 +3,9 @@
   <img src="assets/github-header-light.svg" width="100%" alt="Vladyslav Prytula">
 </picture>
 
-# Vladyslav Prytula, product engineer in Bratislava
+# Vladyslav Prytula, product engineer and React Native developer
 
-I build whole products with AI agents: the app on your phone, the website and the server behind them. I'm also a React Native developer. My latest product is on the App Store.
+I build whole products with AI agents, from idea to launch: the app on your phone, the website and the server behind them. My latest is on the App Store.
 
 I can build your first version, take over an existing product or join your team. I'm available from January 2027 for a job or a freelance project, in Bratislava or remote. [See my work](https://vladyslav-prytula.github.io/), [book a free call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
 
@@ -15,11 +15,13 @@ I can build your first version, take over an existing product or join your team.
 - **[Gasless Wallet](https://t.me/GaslessWalletBot)** is a Telegram Mini App for sending digital dollars, with nothing to install. I built the app, its bot and the server. It shows the fee first and then every step until the money arrives. [How I built it](https://vladyslav-prytula.github.io/gasless/)
 - **[Tronergy](https://tronergy.io)** is a paid service that can lower the fees for companies that send digital dollars. It has a website, a customer dashboard, a server and a Telegram bot. I built every version of it: the first by hand, the next with AI agents. [How I built it](https://vladyslav-prytula.github.io/tronergy/)
 
-The code belongs to XPAID, where I built them, so you won't find it here.
+I built all three at XPAID. The code belongs to XPAID, so I don't publish or share it here.
 
 ## How I work with AI agents
 
-I give each agent a job. They write code at the same time and check each other's work, and I try the whole product before release. If an agent makes a mistake, it's my mistake, because it's my work. I wrote the first versions of Gasless Wallet and Tronergy by hand, so I know what to look for. [How I get agents to work as a team](https://vladyslav-prytula.github.io/ai-agents/)
+I give each agent a job. They write code at the same time and check each other's work, and I try the whole product before release. If an agent makes a mistake, it's my mistake, because it's my work. I wrote the first versions of Gasless Wallet and Tronergy by hand, so I know what to look for. [How I check what AI agents write](https://vladyslav-prytula.github.io/ai-agents/#checks)
+
+I also test AI models. I gave seven of them ten decisions about a payment fee, and in six of the ten the right answer was to buy nothing. [See which models knew](https://vladyslav-prytula.github.io/when-to-buy-nothing/)
 
 ## Help with other people's projects
 
