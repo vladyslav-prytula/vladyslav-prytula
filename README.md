@@ -21,7 +21,7 @@ I'm looking for a job from January 2027, in Bratislava or remote. A freelance pr
 - **[Gasless Wallet](https://t.me/GaslessWalletBot)**, a wallet inside Telegram that can pay up to 100 people at once. React, NestJS and PostgreSQL. [How I built it](https://vladyslav-prytula.github.io/gasless/)
 - **[Tronergy](https://tronergy.io)**, a paid service that can lower the fees for companies that send digital dollars. A shop, billing, a dashboard, an API and a Telegram bot in Next.js and Node.js. [How I built it](https://vladyslav-prytula.github.io/tronergy/)
 
-I built all three at XPAID, August 2024 to December 2026. The code belongs to XPAID, so I can't show it here, but I can walk you through how it works.
+I built all three at a company that makes payment products, August 2024 to December 2026. The code belongs to that company, so I can't show it here, but I can walk you through how it works.
 
 I also designed and built most of a payment platform there, with a small team: Temporal workflows and Blnk, an open-source ledger. It was a beta and wasn't released. Among crypto networks I know TRON best. [What I know about moving money](https://vladyslav-prytula.github.io/hiring/#payments)
 
