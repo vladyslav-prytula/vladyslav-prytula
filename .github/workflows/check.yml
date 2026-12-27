@@ -1,4 +1,4 @@
-# Runs the example of the README with saved answers, so that people don't copy code that stopped working.
+# Runs the example for tron-tx-verdict with saved answers, so that people don't copy code that stopped working.
 name: Check
 
 on:

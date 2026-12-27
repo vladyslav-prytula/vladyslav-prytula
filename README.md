@@ -5,69 +5,28 @@
 
 # Vladyslav Prytula, product engineer and React Native developer
 
-I build whole products with AI agents, from idea to launch: the app on your phone, the website and the server behind them. My latest is on the App Store.
+I build whole products with AI agents: the app on your phone, the website and the server behind them. My latest is on the App Store.
 
-I can build your first version, take over an existing product or join your team. I'm available from January 2027 for a job or a freelance project, in Bratislava or remote. [See my work](https://vladyslav-prytula.github.io/), [book a free call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
+I'm looking for a job from January 2027, in Bratislava or remote. A freelance project is fine too. [My CV and work](https://vladyslav-prytula.github.io/hiring/), [a free 15-minute call](https://cal.com/vladyslav-sfnxbc/15min), [email](mailto:vladprytula.work@gmail.com) or [Telegram](https://t.me/vladprytula_work).
+
+## Check my work in five minutes
+
+- **A bug I explained.** The customer portal of [Open Mercato](https://github.com/open-mercato/open-mercato/issues/1083), an open source platform, reset every time someone opened another page. I found out why: a Next.js layout was built again on each change. The maintainer built the fix and released it.
+- **Code you can read.** [tron-tx-verdict](https://github.com/Tronergy/tron-tx-verdict) checks if a payment really arrived and if it's safe to send it again. A tool changed this code on purpose in 1,001 ways, and the tests found 977. [The report](https://github.com/Tronergy/tron-tx-verdict/blob/main/TESTING.md) explains the other 24.
+- **An MCP server in use.** [This guide](https://docs.tronergy.io/docs/guides/mcp) shows how Claude or ChatGPT place orders at Tronergy, up to a limit the customer sets for 24 hours. I built the server.
 
 ## Three products I built
 
-- **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)** is an iPhone app for sending digital dollars, a kind of crypto. I built the app, the web pages and the server entirely with AI agents. It went from first code to the App Store in about six months. [How I built it](https://vladyslav-prytula.github.io/sendy/)
-- **[Gasless Wallet](https://t.me/GaslessWalletBot)** is a Telegram Mini App for sending digital dollars, with nothing to install. I built the app, its bot and the server. It shows the fee first and then every step until the money arrives. [How I built it](https://vladyslav-prytula.github.io/gasless/)
-- **[Tronergy](https://tronergy.io)** is a paid service that can lower the fees for companies that send digital dollars. It has a website, a customer dashboard, a server and a Telegram bot. I built every version of it: the first by hand, the next with AI agents. [How I built it](https://vladyslav-prytula.github.io/tronergy/)
+- **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)**, an iPhone app for sending digital dollars, a kind of crypto. React Native, Expo and some Swift, with a TypeScript and PostgreSQL server. About six months from first code to the App Store, with AI agents from the start. [How I built it](https://vladyslav-prytula.github.io/sendy/)
+- **[Gasless Wallet](https://t.me/GaslessWalletBot)**, a wallet inside Telegram that can pay up to 100 people at once. React, NestJS and PostgreSQL. [How I built it](https://vladyslav-prytula.github.io/gasless/)
+- **[Tronergy](https://tronergy.io)**, a paid service that can lower the fees for companies that send digital dollars. A shop, billing, a dashboard, an API and a Telegram bot in Next.js and Node.js. [How I built it](https://vladyslav-prytula.github.io/tronergy/)
 
-I built all three at XPAID. The code belongs to XPAID, so I don't publish or share it here.
+I built all three at XPAID, August 2024 to December 2026. The code belongs to XPAID, so I can't show it here, but I can walk you through how it works.
 
 ## How I work with AI agents
 
-I give each agent a job. They write code at the same time and check each other's work, and I try the whole product before release. If an agent makes a mistake, it's my mistake, because it's my work. I wrote the first versions of Gasless Wallet and Tronergy by hand, so I know what to look for. [How I check what AI agents write](https://vladyslav-prytula.github.io/ai-agents/#checks)
+They write most of my code and check each other's work. I decide what to build, try the whole product before release and answer for the result. I wrote the first versions of Gasless Wallet and Tronergy by hand, so I know what to look for. [How I check what agents write](https://vladyslav-prytula.github.io/ai-agents/)
 
-I also test AI models. I gave seven of them ten decisions about a payment fee, and in six of the ten the right answer was to buy nothing. [See which models knew](https://vladyslav-prytula.github.io/when-to-buy-nothing/)
+I also gave seven AI models ten decisions about a payment fee. In six of the ten, the right answer was to buy nothing. [See which models knew](https://vladyslav-prytula.github.io/when-to-buy-nothing/)
 
-## Help with other people's projects
-
-- In **[Open Mercato](https://github.com/open-mercato/open-mercato/issues/1083)**, the customer portal reset every time someone opened another page. I found the cause and suggested a fix. The maintainer built it and released it.
-- In **[Vultisig](https://github.com/vultisig/vultisig-sdk/pull/2735)**, an open source crypto wallet, the fee shown before sending was too high. I checked it against the live network and sent a fix. It's waiting for review.
-
-I work full-stack in TypeScript: React Native and Expo for iOS, React and Next.js for the web, Node.js, NestJS and PostgreSQL for the server, and Telegram Mini Apps. I build with Claude Code and Codex, and I made an MCP server so that Claude or ChatGPT can place orders in Tronergy. Most of my work so far is in payments and fintech. [More about my React Native work](https://vladyslav-prytula.github.io/react-native-developer/)
-
-*Updated in December 2026.*
-
-## For developers
-
-`tron-tx-verdict` is a small open source package of Tronergy. It answers a hard question about payments: did this money really arrive? It only reads, and it needs no key.
-
-### Installation
-
-```sh
-npm install tron-tx-verdict
-```
-
-### Usage
-
-Save this as `check.mjs` and run `node check.mjs`. It checks a real payment of 20,000 digital dollars.
-
-```js
-import { verifyPayment } from 'tron-tx-verdict'
-
-const usdt = 'TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t'
-const payment = await verifyPayment({
-  nodes: ['https://tron-rpc.publicnode.com'],
-  txid: '7add1c2ae7a1fd7f8c42bcbde096f73bec685da4f87db4238e71b29f1414580d',
-  token: usdt,
-  to: 'TBkeDcexBphUUSU6y4DnZsY4MpdeKJnTJN',
-  amount: '20000000000', // in millionths
-})
-console.log(payment.ok, payment.reason) // true ok
-```
-
-More in its [README](https://github.com/Tronergy/tron-tx-verdict#readme).
-
-[![Links](https://github.com/vladyslav-prytula/vladyslav-prytula/actions/workflows/links.yml/badge.svg)](https://github.com/vladyslav-prytula/vladyslav-prytula/actions/workflows/links.yml)
-
-### Contributing
-
-This page is my own text, so I take no changes. If you see a mistake, tell me: [CONTRIBUTING.md](CONTRIBUTING.md).
-
-### License
-
-[CC BY 4.0](LICENSE) for the text.
+*Updated in December 2026. The text is under [CC BY 4.0](LICENSE).*

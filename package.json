@@ -2,7 +2,7 @@
   "name": "profile-example",
   "version": "1.0.0",
   "private": true,
-  "description": "Runs the example on my GitHub profile, so that it keeps working.",
+  "description": "Runs the example for tron-tx-verdict, so that it keeps working.",
   "license": "CC-BY-4.0",
   "type": "module",
   "engines": {
