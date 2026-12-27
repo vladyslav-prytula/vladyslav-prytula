@@ -23,6 +23,8 @@ I'm looking for a job from January 2027, in Bratislava or remote. A freelance pr
 
 I built all three at XPAID, August 2024 to December 2026. The code belongs to XPAID, so I can't show it here, but I can walk you through how it works.
 
+I also designed and built most of a payment platform there, with a small team: Temporal workflows and Blnk, an open-source ledger. It was a beta and wasn't released. Among crypto networks I know TRON best. [What I know about moving money](https://vladyslav-prytula.github.io/hiring/#payments)
+
 ## How I work with AI agents
 
 They write most of my code and check each other's work. I decide what to build, try the whole product before release and answer for the result. I wrote the first versions of Gasless Wallet and Tronergy by hand, so I know what to look for. [How I check what agents write](https://vladyslav-prytula.github.io/ai-agents/)
