@@ -1,4 +1,4 @@
-// npm test: the example on the profile must be the tested one, and it must still print what the README says.
+// npm test: the example for tron-tx-verdict must still work, with saved answers and no network.
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -13,18 +13,6 @@ const saved = path('fixtures/answers.json')
 
 const run = (answers) => execFileSync(process.execPath, ['--import', pathToFileURL(path('saved-answers.mjs')).href, example],
   { encoding: 'utf8', env: { ...process.env, ANSWERS: answers } }).trim()
-
-test('the README shows exactly the tested file', () => {
-  const blocks = [...readFileSync(path('../README.md'), 'utf8').matchAll(/```js\n(.*?)```/gs)]
-  assert.equal(blocks.length, 1)
-  assert.equal(blocks[0][1], readFileSync(example, 'utf8'))
-})
-
-test('the README installs the tested package', () => {
-  const { dependencies } = JSON.parse(readFileSync(path('../package.json'), 'utf8'))
-  assert.deepEqual(Object.keys(dependencies), ['tron-tx-verdict'])
-  assert.match(readFileSync(path('../README.md'), 'utf8'), /^npm install tron-tx-verdict$/m)
-})
 
 test('the example says that the payment arrived', () => {
   assert.equal(run(saved), 'true ok')

@@ -9,5 +9,5 @@ Commands, results or a picture.
 ## Before you send it
 
 - [ ] The checks in CONTRIBUTING.md pass
-- [ ] The README and CHANGELOG say the same as the code
+- [ ] The README says the same as the code
 - [ ] No keys, tokens or private data

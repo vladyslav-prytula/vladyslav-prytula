@@ -2,7 +2,7 @@
 
 This repository holds the text of my GitHub profile, so I don't take changes to it. A dead link or a mistake is still worth telling me about: please open an issue.
 
-The code in the README is the same as in [examples/check.mjs](examples/check.mjs). To test it, you need Node.js 22 or later:
+[examples/check.mjs](examples/check.mjs) shows how to use tron-tx-verdict, one of the projects in the README. To test it, you need Node.js 22 or later:
 
 ```sh
 npm ci
